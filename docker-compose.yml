@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:15.3
+    environment:
+      POSTGRES_USER: amin
+      POSTGRES_PASSWORD: 123456
+      POSTGRES_DB: messengerDB
+    ports:
+      - "5432:5432"
+
